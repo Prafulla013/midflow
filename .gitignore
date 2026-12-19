@@ -1,0 +1,11 @@
+node_modules
+.next
+.vercel
+.env
+.env.local
+next-env.d.ts
+public/pdf.worker.min.js
+public/ffmpeg
+tsconfig.tsbuildinfo
+public/pdfjs
+scratch
